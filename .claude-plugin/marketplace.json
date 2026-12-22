@@ -1,0 +1,5 @@
+{
+  "name": "agent-deck",
+  "owner": { "name": "Lyuboo" },
+  "plugins": [{ "name": "agent-deck", "source": "./" }]
+}

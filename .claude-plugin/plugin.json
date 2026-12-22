@@ -1,0 +1,6 @@
+{
+  "name": "agent-deck",
+  "version": "0.4.1",
+  "description": "Live board of agents across all your local sessions: session label, context %, model, current action, questions and approvals waiting, plus usage limits",
+  "types": "./types/index.d.ts"
+}
